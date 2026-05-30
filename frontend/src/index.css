@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-[#0f172a] text-white antialiased;
+  background-image: radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.14), transparent 20%),
+    radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.12), transparent 18%);
+}
+
+button, input, textarea, select {
+  @apply bg-slate-900 text-white border border-slate-700 placeholder:text-slate-500 rounded-xl;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.35);
+}
